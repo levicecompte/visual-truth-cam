@@ -8,6 +8,7 @@ import { Hero } from "@/components/dar/Hero";
 import { BookingWidget } from "@/components/dar/BookingWidget";
 import { Manifeste, Jardin, Table, Rooftop } from "@/components/dar/Sections";
 import { Suites, Spa, Ateliers, Experiences, Footer } from "@/components/dar/Sections2";
+import { useState } from "react";
 
 const title = "DAR ELIA — Palace 5★ à Marrakech, jardin secret & piscine rooftop";
 const description =
@@ -33,6 +34,8 @@ export const Route = createFileRoute("/")({
 });
 
 function Index() {
+  const [bookingOpen, setBookingOpen] = useState(false);
+
   return (
     <LangProvider>
       <SmoothScroll />
@@ -40,7 +43,7 @@ function Index() {
       <Loader />
       <Nav />
       <main className="bg-noir">
-        <Hero />
+        <Hero onBook={() => setBookingOpen(true)} />
         <Manifeste />
         <Jardin />
         <Table />
@@ -51,7 +54,7 @@ function Index() {
         <Experiences />
       </main>
       <Footer />
-      <BookingWidget />
+      <BookingWidget open={bookingOpen} onOpenChange={setBookingOpen} />
     </LangProvider>
   );
 }

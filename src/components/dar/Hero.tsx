@@ -4,7 +4,7 @@ import heroImg from "@/assets/hero-jardin.jpg";
 import { useLang } from "@/lib/i18n";
 import { Magnetic } from "./Magnetic";
 
-export function Hero() {
+export function Hero({ onBook }: { onBook: () => void }) {
   const ref = useRef<HTMLElement>(null);
   const { t, lang } = useLang();
   const { scrollYProgress } = useScroll({
@@ -85,12 +85,13 @@ export function Hero() {
           className="mt-10 flex flex-wrap items-center gap-4"
         >
           <Magnetic>
-            <a
-              href="#reserver"
+            <button
+              type="button"
+              onClick={onBook}
               className="btn-liquid inline-block border border-cuivre bg-cuivre/10 px-9 py-4 font-sans text-[0.68rem] tracking-[0.28em] text-cuivre uppercase transition-colors duration-500 hover:text-noir"
             >
               {t.hero.cta1}
-            </a>
+            </button>
           </Magnetic>
           <Magnetic>
             <a
@@ -108,9 +109,6 @@ export function Hero() {
         style={{ opacity: fade }}
         className="absolute right-6 bottom-8 hidden flex-col items-center gap-3 lg:right-12 lg:flex"
       >
-        <span className="font-sans text-[0.6rem] tracking-[0.3em] text-pierre/50 uppercase [writing-mode:vertical-rl]">
-          {t.hero.scroll}
-        </span>
         <motion.span
           className="w-px bg-cuivre"
           animate={{ height: [12, 42, 12] }}
