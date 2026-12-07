@@ -177,6 +177,22 @@
   border: 1px solid oklch(0.63 0.071 48 / 0.28);
 }
 
+@utility frame-braid {
+  padding: 9px;
+  background:
+    repeating-conic-gradient(
+        from 45deg,
+        #f6e5ad 0deg 45deg,
+        #936c30 45deg 90deg,
+        #d1ad61 90deg 135deg,
+        #fff0b8 135deg 180deg
+      )
+      0 0 / 18px 18px;
+  box-shadow:
+    0 18px 60px oklch(0 0 0 / 0.55),
+    0 0 32px oklch(0.78 0.12 83 / 0.16);
+}
+
 @utility light-rays {
   position: relative;
   &::before {

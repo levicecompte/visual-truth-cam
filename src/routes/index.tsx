@@ -6,6 +6,7 @@ import { Loader } from "@/components/dar/Loader";
 import { Nav } from "@/components/dar/Nav";
 import { Hero } from "@/components/dar/Hero";
 import { BookingWidget } from "@/components/dar/BookingWidget";
+import { Director } from "@/components/dar/Director";
 import { Manifeste, Jardin, Table, Rooftop } from "@/components/dar/Sections";
 import { Suites, Spa, Ateliers, Experiences, Footer } from "@/components/dar/Sections2";
 import { useState } from "react";
@@ -46,6 +47,7 @@ function Index() {
       <main className="bg-noir">
         <Hero onBook={openBooking} />
         <Manifeste />
+        <Director />
         <Jardin />
         <Table />
         <Rooftop />

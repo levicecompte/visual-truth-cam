@@ -29,6 +29,12 @@ export const fr = {
     body: "DAR ELIA est né d'une obsession : faire dialoguer l'art de vivre à la française et le savoir-faire marocain, sans jamais élever la voix. Trente-deux clés seulement. Un jardin secret de 1 200 m² planté de palmiers, d'orangers et de jasmin. Une piscine miroir perchée sur les toits, face à la Koutoubia. Une table qui vise sa première étoile. Le luxe ici ne se montre pas : il se respire.",
     signature: "Maison indépendante — Marrakech, Médina",
   },
+  director: {
+    eyebrow: "La direction de la maison",
+    title: "Le directeur de l’hôtel",
+    body: "Une maison singulière commence par un accueil sincère. Le directeur de DAR ELIA vous souhaite la bienvenue au cœur de la médina.",
+    imageAlt: "Portrait du directeur de l’hôtel DAR ELIA",
+  },
   jardin: {
     eyebrow: "Le Jardin Secret",
     title: "Une promenade de 1 200 m²",
@@ -230,6 +236,12 @@ export const en: Dict = {
     title: "Authentic Moroccan elegance since 2025",
     body: "DAR ELIA was born from one obsession: letting French art de vivre and Moroccan craft speak to each other, never raising their voice. Thirty-two keys only. A 1,200 sqm secret garden of palms, orange trees and jasmine. A mirror pool perched on the roofs, facing the Koutoubia. A table reaching for its first star. Luxury here is not displayed — it is breathed.",
     signature: "Independent house — Marrakech, Medina",
+  },
+  director: {
+    eyebrow: "The house’s leadership",
+    title: "The hotel director",
+    body: "A distinctive house begins with a sincere welcome. The director of DAR ELIA welcomes you to the heart of the medina.",
+    imageAlt: "Portrait of the DAR ELIA hotel director",
   },
   jardin: {
     eyebrow: "The Secret Garden",
