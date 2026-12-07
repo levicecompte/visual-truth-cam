@@ -45,7 +45,7 @@ function Index() {
       <Loader />
       <Nav />
       <main className="bg-noir">
-        <Hero onBook={openBooking} />
+        <Hero />
         <Manifeste />
         <Director />
         <Jardin />

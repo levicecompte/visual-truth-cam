@@ -31,7 +31,7 @@ export const fr = {
   },
   director: {
     eyebrow: "La direction de la maison",
-    title: "Le directeur de l’hôtel",
+    title: "Le directeur du palace",
     body: "Une maison singulière commence par un accueil sincère. Le directeur de DAR ELIA vous souhaite la bienvenue au cœur de la médina.",
     imageAlt: "Portrait du directeur de l’hôtel DAR ELIA",
   },
@@ -239,7 +239,7 @@ export const en: Dict = {
   },
   director: {
     eyebrow: "The house’s leadership",
-    title: "The hotel director",
+    title: "The palace director",
     body: "A distinctive house begins with a sincere welcome. The director of DAR ELIA welcomes you to the heart of the medina.",
     imageAlt: "Portrait of the DAR ELIA hotel director",
   },
