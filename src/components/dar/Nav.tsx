@@ -2,7 +2,6 @@ import { useEffect, useState } from "react";
 import { motion, AnimatePresence } from "motion/react";
 import { Menu, X } from "lucide-react";
 import { useLang } from "@/lib/i18n";
-import { Magnetic } from "./Magnetic";
 
 export function Nav() {
   const { t, lang, setLang } = useLang();
@@ -75,15 +74,6 @@ export function Nav() {
                 </button>
               ))}
             </div>
-
-            <Magnetic className="hidden sm:inline-block">
-              <a
-                href="#reserver"
-                className="btn-liquid border border-cuivre/60 px-6 py-2.5 font-sans text-[0.68rem] tracking-[0.26em] text-cuivre uppercase transition-colors duration-500 hover:text-noir"
-              >
-                {t.nav.book}
-              </a>
-            </Magnetic>
 
             <button
               onClick={() => setOpen(true)}

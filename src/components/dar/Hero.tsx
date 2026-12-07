@@ -1,5 +1,6 @@
 import { useRef } from "react";
 import { motion, useScroll, useTransform } from "motion/react";
+import { Calendar } from "lucide-react";
 import heroImg from "@/assets/hero-jardin.jpg";
 import { useLang } from "@/lib/i18n";
 import { Magnetic } from "./Magnetic";
@@ -88,8 +89,9 @@ export function Hero({ onBook }: { onBook: () => void }) {
             <button
               type="button"
               onClick={onBook}
-              className="btn-liquid inline-block border border-cuivre bg-cuivre/10 px-9 py-4 font-sans text-[0.68rem] tracking-[0.28em] text-cuivre uppercase transition-colors duration-500 hover:text-noir"
+              className="glass-copper inline-flex items-center gap-3 px-6 py-4 font-sans text-[0.68rem] tracking-[0.26em] text-cuivre uppercase transition-colors duration-300 hover:bg-cuivre/10 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cuivre"
             >
+              <Calendar className="h-4 w-4" />
               {t.hero.cta1}
             </button>
           </Magnetic>

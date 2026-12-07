@@ -35,6 +35,7 @@ export const Route = createFileRoute("/")({
 
 function Index() {
   const [bookingOpen, setBookingOpen] = useState(false);
+  const openBooking = () => setBookingOpen(true);
 
   return (
     <LangProvider>
@@ -43,7 +44,7 @@ function Index() {
       <Loader />
       <Nav />
       <main className="bg-noir">
-        <Hero onBook={() => setBookingOpen(true)} />
+        <Hero onBook={openBooking} />
         <Manifeste />
         <Jardin />
         <Table />
@@ -54,7 +55,11 @@ function Index() {
         <Experiences />
       </main>
       <Footer />
-      <BookingWidget open={bookingOpen} onOpenChange={setBookingOpen} />
+      <BookingWidget
+        open={bookingOpen}
+        onOpen={openBooking}
+        onClose={() => setBookingOpen(false)}
+      />
     </LangProvider>
   );
 }

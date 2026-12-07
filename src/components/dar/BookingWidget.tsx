@@ -5,10 +5,12 @@ import { useLang } from "@/lib/i18n";
 
 export function BookingWidget({
   open,
-  onOpenChange,
+  onOpen,
+  onClose,
 }: {
   open: boolean;
-  onOpenChange: (open: boolean) => void;
+  onOpen: () => void;
+  onClose: () => void;
 }) {
   const { t } = useLang();
   const [sent, setSent] = useState(false);
@@ -31,7 +33,7 @@ export function BookingWidget({
           >
             <div className="flex items-center justify-between">
               <h3 className="font-serif text-2xl text-pierre">{t.booking.title}</h3>
-              <button type="button" onClick={() => onOpenChange(false)} aria-label="Fermer">
+              <button type="button" onClick={onClose} aria-label="Fermer">
                 <X className="h-4 w-4 text-pierre/60" />
               </button>
             </div>
@@ -88,10 +90,10 @@ export function BookingWidget({
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: 20 }}
-            onClick={() => onOpenChange(true)}
+            onClick={onOpen}
             className="glass-copper flex items-center gap-3 px-6 py-4 font-sans text-[0.68rem] tracking-[0.26em] text-cuivre uppercase"
           >
-            <Calendar className="h-4 w-4" />
+            <Calendar className="h-4 w-4 text-cuivre" />
             {t.booking.title}
           </motion.button>
         )}
